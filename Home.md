@@ -14,8 +14,10 @@ cpalexan@ualberta.ca
 Communication
 -------------
 
-I have added everyone to the two documents we are going to be using for the design you should have received an email. 
+I have added everyone to the two documents we are going to be using for design purposes you should have received an email for GOOGLE DOCS. 
 
 I have setup a slack group called Cmput302Team5 the email will show you how to setup your account.
+
+
 
 
