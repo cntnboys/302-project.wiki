@@ -8,8 +8,9 @@ Cameron Alexander
 cpalexan@ualberta.ca  
 780-863-3771  
 
-
-
+Jeremy Nguyen
+jdn5@ualberta.ca
+780-908-3970
 
 Communication
 -------------
