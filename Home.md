@@ -11,6 +11,10 @@ cpalexan@ualberta.ca
 Jeremy Nguyen  
 jdn5@ualberta.ca  
 780-908-3970  
+  
+Brandon Yue  
+byue@ualberta.ca  
+780-263-9332  
 
 Communication
 -------------
