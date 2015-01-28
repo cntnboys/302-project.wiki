@@ -8,6 +8,10 @@ Jan 27
 - Added in picture in Team discussion 
 - Added in picture of req notes I took in first meeting with professor and TA. 
 
+![](http://s27.postimg.org/wjmilz4xv/IMG_0512.jpg)
+
+![](http://s3.postimg.org/fl2502ppf/IMG_0515.jpg)
+
 Work Allocation for Design Documents
 -----------------------
 1. Document Introductions / Requirement Capturing  **(Cameron)**
@@ -16,6 +20,3 @@ Work Allocation for Design Documents
 4. WebApp Design/Server / Research / Detailed Design **(Devon and John) (Group)**
 5. Task Analysis **(Group ALL)**
 
-![](http://s27.postimg.org/wjmilz4xv/IMG_0512.jpg)
-
-![](http://s3.postimg.org/fl2502ppf/IMG_0515.jpg)
