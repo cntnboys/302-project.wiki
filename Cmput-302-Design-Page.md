@@ -8,7 +8,7 @@ Jan 27
 - Added in picture in Team discussion 
 - Added in picture of req notes I took in first meeting with professor and TA. 
 
-Design Work Allocation for Design Documents
+Work Allocation for Design Documents
 -----------------------
 1. Document Introductions / Requirement Capturing  **(Cameron)**
 2. Document Design Goals **(Cameron) (Group)**
