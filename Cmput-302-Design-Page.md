@@ -12,6 +12,8 @@ Jan 27
 
 ![](http://s3.postimg.org/fl2502ppf/IMG_0515.jpg)
 
+![](http://s3.postimg.org/huzg2bder/IMG_0516.jpg)
+
 Work Allocation for Design Documents
 -----------------------
 1. Document Introductions / Requirement Capturing  **(Cameron)**
