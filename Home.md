@@ -7,3 +7,15 @@ Team Members / Contact Info
 Cameron Alexander  
 cpalexan@ualberta.ca  
 780-863-3771  
+
+
+
+
+Communication
+-------------
+
+I have added everyone to the two documents we are going to be using for the design you should have received an email. 
+
+I have setup a slack group called Cmput302Team5 the email will show you how to setup your account.
+
+
