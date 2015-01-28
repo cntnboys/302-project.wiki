@@ -11,9 +11,9 @@ Jan 27
 Design Work Allocation for Design Documents
 -----------------------
 1. Document Introductions / Requirement Capturing  **(Cameron)**
-2. Document Design Goals **(Cameron) (Group for additions)**
+2. Document Design Goals **(Cameron) (Group)**
 3. Android Interface Design X 2 / Research / Detailed Design **(Brandon and Jeremy) (Group)**
-4. WebApp Design/Server / Research / Detailed Design **(Devon and John) (Group for additions)**
-5. Task Analysis (Group ALL)
+4. WebApp Design/Server / Research / Detailed Design **(Devon and John) (Group)**
+5. Task Analysis **(Group ALL)**
 
 ![](http://s27.postimg.org/wjmilz4xv/IMG_0512.jpg)
