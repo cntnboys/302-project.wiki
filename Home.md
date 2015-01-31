@@ -16,6 +16,10 @@ Brandon Yue
 byue@ualberta.ca  
 780-263-9332  
 
+John (Chun-Han) Lee
+chunhan@ualberta.ca
+780-884-0628
+
 Communication
 -------------
 
