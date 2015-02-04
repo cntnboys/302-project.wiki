@@ -24,3 +24,21 @@ Work Allocation for Design Documents
 ![](http://s3.postimg.org/huzg2bder/IMG_0516.jpg)
 
 
+Feb 2
+-------
+
+-Met with Med-road team to go over requirements/rough design draft
+-Team meeting, discussed Project task allocation,Task Priorities, Design Good copy
+-Finalized roles for project
+-Decided on tentative dates for project milestones
+-Talked about project design and implementation
+
+To-Do for Design Final Copy (Due Feb 8)
+--------------------------
+1. Update requirements / design goals , update task allocation, add timeline , High Level system diagram **(CAM)**
+2. Android App mock-ups/rationals** (Brandon and Jeremy)**
+3. Web App mock-ups/rationals **(John and Devon)**
+4. User Use cases **(Everyone)**
+5. Task Analysis **(Everyone)**
+
+![](http://s9.postimg.org/9lqnfpxlr/IMG_0551.jpg)
