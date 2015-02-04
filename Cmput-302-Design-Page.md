@@ -36,9 +36,9 @@ Feb 2
 To-Do for Design Final Copy (Due Feb 8)
 --------------------------
 1. Update requirements / design goals , update task allocation, add timeline , High Level system diagram **(CAM)**
-2. Android App mock-ups/rationals** (Brandon and Jeremy)**
+2. Android App mock-ups/rationals **(Brandon and Jeremy)**
 3. Web App mock-ups/rationals **(John and Devon)**
 4. User Use cases **(Everyone)**
 5. Task Analysis **(Everyone)**
 
-![](http://s9.postimg.org/9lqnfpxlr/IMG_0551.jpg)
+![](http://s24.postimg.org/4jc5ymv3p/IMG_0551.jpg)
