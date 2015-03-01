@@ -1,11 +1,18 @@
-**To start virtual environment** </br>
-cd 302-project </br>
-source venv/bin/activate</br></br>
+**To start virtual environment** 
 
-**To quit virtual environment**</br>
-deactivate</br></br>
+cd 302-project 
 
-**To runserver**</br>
-In 302-project directory</br>
-cd Webapps</br>
-./manage.py runserver</br></br>
+source venv/bin/activate
+
+
+**To quit virtual environment**
+
+deactivate
+
+**To runserver**
+
+In 302-project directory
+
+cd Webapps
+
+./manage.py runserver
