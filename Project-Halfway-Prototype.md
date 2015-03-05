@@ -16,3 +16,17 @@ March 3 Group Meeting
 5. Cameron making changes on the design report from last TA/prof feedback
 
 Group meeting on Thursday to work on project 11-3pm 
+
+March 5 Group Meeting to work on project (Android App reqs left to do) Brandon and Cameron
+----------------------------------------------------------------------
+* patient data recorded and sent to database
+* Skype capability
+* Login/authentication
+* Data encryption of patient data ( sent and retrieved from database )
+* Alarms for certain data levels
+* Patient records obtainable
+* Update patient info
+* Creating new patients
+
+
+
