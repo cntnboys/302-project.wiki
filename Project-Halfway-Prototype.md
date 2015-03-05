@@ -17,7 +17,7 @@ March 3 Group Meeting
 
 Group meeting on Thursday to work on project 11-3pm 
 
-March 5 Group Meeting to work on project (Android App reqs left to do) Brandon and Cameron
+March 5 Group Meeting to work on project (Android App reqs left to do) Brandon and Cameron, Jeremy
 ----------------------------------------------------------------------
 * patient data recorded and sent to database
 * Skype capability
@@ -27,6 +27,6 @@ March 5 Group Meeting to work on project (Android App reqs left to do) Brandon a
 * Patient records obtainable
 * Update patient info
 * Creating new patients
-
+* Schema for data
 
 
